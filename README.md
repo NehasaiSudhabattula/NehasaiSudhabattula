@@ -32,3 +32,9 @@
 📫 Connect With Me
 - Email: nehasainaidu@gmail.com
 - LinkedIn: https://www.linkedin.com/in/nehasai-sudhabathula/
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NehasaiSudhabattula&show_icons=true&theme=dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NehasaiSudhabattula&layout=compact&theme=dark)
