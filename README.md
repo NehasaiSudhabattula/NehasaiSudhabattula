@@ -9,7 +9,7 @@ I'm a B.Tech CSE (AI & ML) student at GRIET interested in building useful softwa
 - Data structures and algorithms
 
 ## Featured projects
-**[NavAstitva](https://github.com/RagaVyshnaviM/NavAstitva) — Collaborative project**: A multilingual, video-first platform built with a friend to connect rural and informal skilled workers with employers, with skill verification, voice-assisted onboarding, and secure-payment features.
+**[NavAstitva](https://github.com/RagaVyshnaviM/NavAstitva) — Collaborative project**: A multilingual, video-first platform built to connect rural and informal skilled workers with employers, with skill verification, voice-assisted onboarding, and secure-payment features.
 
 **[Smart Warehouse Slot Allocation](https://github.com/NehasaiSudhabattula/SmartWareHouse)**: A Spring Boot application that assigns warehouse slots based on product demand, with REST APIs, Spring Data JPA, H2, and a simple HTML/JavaScript frontend.
 
