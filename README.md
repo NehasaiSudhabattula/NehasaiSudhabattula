@@ -14,7 +14,7 @@ I'm a B.Tech CSE (AI & ML) student at GRIET interested in building useful softwa
 **[Smart Warehouse Slot Allocation](https://github.com/NehasaiSudhabattula/SmartWareHouse)**: A Spring Boot application that assigns warehouse slots based on product demand, with REST APIs, Spring Data JPA, H2, and a simple HTML/JavaScript frontend.
 
 ## Education
-B.Tech in Computer Science (AI & ML), GRIET | CGPA: 9.41/10
+B.Tech in Computer Science (AI & ML), GRIET | CGPA: 9.44/10
 
 ## Technologies
 Java · Python · SQL · HTML · CSS · JavaScript · AWS
