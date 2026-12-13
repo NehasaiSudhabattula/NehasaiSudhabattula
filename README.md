@@ -1,40 +1,21 @@
-# Hi there 👋, I'm Sudhabattula Neha Sai
+# Hi, I'm Neha Sai Sudhabattula
 
-🎓 B.Tech CSE (AI & ML) Student at GRIET
+I'm a B.Tech CSE (AI & ML) student at GRIET interested in building useful software with Java, AI/ML, and cloud technologies.
 
-💡 Passionate about Software Development, AI/ML, Cloud Computing, and Open Source.
+## Areas I'm building in
+- Java and backend development
+- Python and AI/ML
+- AWS and cloud computing
+- Data structures and algorithms
 
-🌱 Currently Learning:
-- Data Structures & Algorithms
-- Java Development
-- AWS Cloud
-- Machine Learning
+## Featured project
+**[Smart Warehouse Slot Allocation](https://github.com/NehasaiSudhabattula/SmartWareHouse)** — A Spring Boot application that assigns warehouse slots based on product demand, with REST APIs, Spring Data JPA, H2, and a simple HTML/JavaScript frontend.
 
-🏆 Academic Highlights
-- CGPA: 9.41/10
-- 10 CGPA in Class 10
-- 98.3% in Intermediate (MPC)
-- 90 Percentile in JEE Main
-- TG-EAPCET Rank: 8131
+## Education
+B.Tech in Computer Science (AI & ML), GRIET | CGPA: 9.41/10
 
-💻 Technical Skills
-- Java
-- Python
-- SQL
-- HTML, CSS, JavaScript
-- AWS
+## Technologies
+Java · Python · SQL · HTML · CSS · JavaScript · AWS
 
-🚀 Projects
-- NavAstitva – AI-powered Rural Job Platform
-- Quiz Genius – AI-based Quiz Generator
-- SocioVerse – Community Management Platform
-
-📫 Connect With Me
-- Email: nehasainaidu@gmail.com
-- LinkedIn: https://www.linkedin.com/in/nehasai-sudhabathula/
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NehasaiSudhabattula&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NehasaiSudhabattula&layout=compact&theme=dark)
+## Connect
+[LinkedIn](https://www.linkedin.com/in/nehasai-sudhabathula/) · [Email](mailto:nehasainaidu@gmail.com)
